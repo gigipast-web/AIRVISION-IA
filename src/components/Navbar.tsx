@@ -44,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 HairVision <span className={isLightMode ? "text-[#6E4900]" : "text-[#F5D061]"}>IA</span>
               </h1>
             </div>
-            <p className={`font-signature text-[17px] leading-tight tracking-wide mt-0.5 ${isLightMode ? "text-[#1C1508]" : "text-[#F5D061]"}`}>
+            <p className={`font-signature text-[17px] leading-tight tracking-wide mt-0.5 inline-block ${isLightMode ? "signature-glow-light" : "signature-glow-dark"}`}>
               Audrey Pasquelin
             </p>
           </div>
