@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "HairVision IA - Coiffeurs & Salons",
+  "short_name": "HairVision",
+  "description": "Plateforme d'intelligence artificielle conçue pour les coiffeurs et coiffeuses : essai virtuel en salon, morpho-visagisme et fiches techniques couleur.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#09090B",
+  "background_color": "#09090B",
+  "icons": [
+    {
+      "src": "/logo-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

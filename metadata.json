@@ -1,0 +1,11 @@
+{
+  "name": "HairVision IA",
+  "description": "Plateforme d'intelligence artificielle conçue pour les coiffeurs et coiffeuses : essai virtuel en salon, morpho-visagisme, fiches techniques couleur, dossiers clients et 1 mois d'essai gratuit offert.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

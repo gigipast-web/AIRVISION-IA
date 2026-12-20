@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+/* 
+ * HAIRVISION IA - LIGHT & DARK THEME SYSTEM
+ * Default: Refined Parisian Haute Coiffure Light Theme
+ */
+
+:root {
+  color-scheme: light;
+  --bg-platform: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f4f5f7;
+  --border-subtle: #e5e7eb;
+  --text-main: #18181b;
+  --text-muted: #525866;
+  --gold-accent: #a17300;
+  --gold-accent-light: #d4af37;
+}
+
+html.theme-dark {
+  color-scheme: dark;
+  --bg-platform: #050505;
+  --bg-surface: #121214;
+  --bg-surface-elevated: #18181b;
+  --border-subtle: #27272a;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --gold-accent: #d4af37;
+}
+
+/* Base Body Transition */
+body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+  background-color: #f8f9fa;
+  color: #18181b;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-signature {
+  font-family: "Parisienne", cursive;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* LIGHT THEME OVERRIDES */
+.theme-light {
+  /* Platform Canvas */
+  background-color: #f8f9fa;
+  color: #18181b;
+}
+
+/* Background surfaces in light mode */
+.theme-light .bg-\[\#050505\],
+.theme-light .bg-\[\#050505\]\/95,
+.theme-light .bg-\[\#0a0a0a\] {
+  background-color: #f8f9fa !important;
+}
+
+.theme-light .bg-zinc-950,
+.theme-light .bg-zinc-950\/80,
+.theme-light .bg-zinc-950\/90 {
+  background-color: #f2f3f5 !important;
+}
+
+.theme-light .bg-zinc-900,
+.theme-light .bg-zinc-900\/90,
+.theme-light .bg-zinc-900\/80,
+.theme-light .bg-zinc-900\/70,
+.theme-light .bg-zinc-900\/60,
+.theme-light .bg-zinc-900\/50 {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+}
+
+.theme-light .bg-zinc-800,
+.theme-light .bg-zinc-800\/80 {
+  background-color: #e5e7eb !important;
+  color: #1f2937 !important;
+}
+
+/* Header & Bottom Nav in Light Mode */
+.theme-light header {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.03) !important;
+}
+
+.theme-light header .text-white {
+  color: #18181b !important;
+}
+
+.theme-light header .text-white\/50 {
+  color: #6b7280 !important;
+}
+
+.theme-light nav.fixed.bottom-0 {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-top: 1px solid #e5e7eb !important;
+  box-shadow: 0 -4px 20px -2px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Typography contrast in light mode */
+.theme-light .text-white {
+  color: #09090b !important;
+}
+
+.theme-light .text-zinc-100 {
+  color: #09090b !important;
+}
+
+.theme-light .text-zinc-200 {
+  color: #18181b !important;
+}
+
+.theme-light .text-zinc-300 {
+  color: #27272a !important;
+}
+
+.theme-light .text-zinc-400 {
+  color: #3f3f46 !important;
+}
+
+.theme-light .text-zinc-500 {
+  color: #52525b !important;
+}
+
+/* Darker luxury gold on light backgrounds for crisp legibility */
+.theme-light .text-amber-200,
+.theme-light .text-amber-300,
+.theme-light .text-amber-400 {
+  color: #6e4900 !important;
+}
+
+.theme-light .text-\[\#D4AF37\] {
+  color: #6e4900 !important;
+}
+
+/* Border overrides in light mode */
+.theme-light .border-zinc-800,
+.theme-light .border-zinc-800\/80,
+.theme-light .border-zinc-800\/50,
+.theme-light .border-zinc-700,
+.theme-light .border-white\/10 {
+  border-color: #e5e7eb !important;
+}
+
+.theme-light .border-\[\#D4AF37\]\/40,
+.theme-light .border-\[\#D4AF37\]\/30,
+.theme-light .border-\[\#D4AF37\]\/20,
+.theme-light .border-amber-500\/30,
+.theme-light .border-amber-500\/20 {
+  border-color: rgba(184, 134, 11, 0.3) !important;
+}
+
+/* Gradients in light mode */
+.theme-light .bg-gradient-to-b.from-zinc-900\/90.to-zinc-950,
+.theme-light .bg-gradient-to-r.from-zinc-900.via-zinc-900.to-amber-950\/50,
+.theme-light .bg-gradient-to-r.from-zinc-900.via-zinc-900.to-\[\#1a170f\],
+.theme-light .bg-gradient-to-r.from-zinc-900.to-zinc-950 {
+  background: linear-gradient(135deg, #ffffff 0%, #faf8f5 100%) !important;
+  border-color: rgba(184, 134, 11, 0.25) !important;
+  box-shadow: 0 4px 20px -2px rgba(184, 134, 11, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04) !important;
+}
+
+.theme-light .bg-gradient-to-r.from-amber-950\/80.via-zinc-900.to-amber-900\/60 {
+  background: linear-gradient(135deg, #fffbeb 0%, #ffffff 50%, #fef3c7 100%) !important;
+  border-color: rgba(212, 175, 55, 0.45) !important;
+  box-shadow: 0 4px 16px -2px rgba(212, 175, 55, 0.1) !important;
+}
+
+.theme-light .bg-gradient-to-r.from-amber-950\/80.via-zinc-900.to-amber-900\/60 .text-amber-100 {
+  color: #78350f !important;
+}
+
+/* Preserving text colors on saturated gold/amber/colored buttons */
+.theme-light .bg-amber-400,
+.theme-light .bg-amber-500,
+.theme-light .bg-\[\#D4AF37\],
+.theme-light .bg-gradient-to-r.from-amber-500.to-amber-400 {
+  color: #121316 !important;
+}
+
+.theme-light .bg-amber-400 .text-zinc-950,
+.theme-light .bg-amber-500 .text-zinc-950,
+.theme-light .bg-\[\#D4AF37\] .text-zinc-950 {
+  color: #09090b !important;
+}
+
+/* Modals in light theme */
+.theme-light .fixed.inset-0.bg-black\/85,
+.theme-light .fixed.inset-0.bg-black\/80 {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+.theme-light .relative.w-full.bg-\[\#0a0a0a\],
+.theme-light .relative.w-full.bg-zinc-950 {
+  background-color: #ffffff !important;
+  border-color: rgba(184, 134, 11, 0.3) !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Inputs, Selects & Sliders */
+.theme-light select,
+.theme-light input[type="text"],
+.theme-light input[type="search"],
+.theme-light textarea {
+  background-color: #ffffff !important;
+  border-color: #d1d5db !important;
+  color: #18181b !important;
+}
+
+.theme-light select:focus,
+.theme-light input[type="text"]:focus,
+.theme-light input[type="search"]:focus,
+.theme-light textarea:focus {
+  border-color: #a17300 !important;
+  outline: none;
+}
+
+/* Sliders */
+.theme-light input[type="range"] {
+  background-color: #e5e7eb !important;
+}
+
+/* Webcam and Live Mirror View Preserves Dark Canvas */
+.preserve-dark,
+.preserve-dark * {
+  /* Keeps the photo studio canvas immersive */
+}
